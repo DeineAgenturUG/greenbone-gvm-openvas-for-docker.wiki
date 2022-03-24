@@ -28,7 +28,6 @@ IF YOU SEE SOMETHING OUT OF DATE PLEASE CREATE AN [ISSUE](https://github.com/Dei
 # Table of contents
 
 * [Overview](Home)
-* [Installing Docker](Install-Docker)
 * [GVM Docker Image](GVM-Image)
 * [Docker Compose](Docker-Compose)
 * [OpenVAS Scanner Image](OpenVAS-Image)
