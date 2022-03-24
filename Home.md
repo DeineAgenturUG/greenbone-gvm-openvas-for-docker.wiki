@@ -14,13 +14,13 @@ This docker image is based on Greenbone Vulnerability Management 21.4.0. This Do
 
 This guide will explain how to deploy our greenbone/openvas container with the postgresql database accessible for third party database tools. This also assumes that you will use the remote openvas scanner for a distributed deploymenti (not required). This allows you control multiple lightweight openvas scanners over SSH with a single webUI. We have modified the way the remote scanner communicates to improve the security and ease of setup.
 
-|Image|Size|Description|
-|-----|----|-----------|
-|`deineagenturug/gvm:latest`|[![Docker Image Size](https://badgen.net/docker/size/deineagenturug/gvm/latest?icon=docker&label=size)](https://hub.docker.com/r/deineagenturug/gvm/)|Basic Image without PDF and Data (this will first Initialized on start) - normal usage with `-v <volume>:/opt/database ...`|
-|`deineagenturug/gvm:latest-full`|[![Docker Image Size](https://badgen.net/docker/size/deineagenturug/gvm/latest-full?icon=docker&label=size)](https://hub.docker.com/r/deineagenturug/gvm/)|Basic Image with PDF support and Data (this will first Initialized on start) - normal usage with `-v <volume>:/opt/database ...`|
-|`deineagenturug/gvm:latest-data`|[![Docker Image Size](https://badgen.net/docker/size/deineagenturug/gvm/latest-data?icon=docker&label=size)](https://hub.docker.com/r/deineagenturug/gvm/)|Image without PDF but with Data initialized - normal usage **WITHOUT** `-v <volume>:/opt/database ...`|
-|`deineagenturug/gvm:latest-data-full`|[![Docker Image Size](https://badgen.net/docker/size/deineagenturug/gvm/latest-data-full?icon=docker&label=size)](https://hub.docker.com/r/deineagenturug/gvm/)|Image with PDF and Data initialized - normal usage **WITHOUT** `-v <volume>:/opt/database ...`|
-|`deineagenturug/openvas-scanner:latest`|[![Docker Image Size](https://badgen.net/docker/size/deineagenturug/openvas-scanner/latest?icon=docker&label=size)](https://hub.docker.com/r/deineagenturug/openvas-scanner/)|Image as Standalone Scanner for usage i.e. in DMZ|
+|Image|Description|
+|-----|-----------|
+|`deineagenturug/gvm:latest`<br />[![Docker Image Size](https://badgen.net/docker/size/deineagenturug/gvm/latest?icon=docker&label=size)](https://hub.docker.com/r/deineagenturug/gvm/)|Basic Image without PDF and Data (this will first Initialized on start) - normal usage with `-v <volume>:/opt/database ...`|
+|`deineagenturug/gvm:latest-full`<br />[![Docker Image Size](https://badgen.net/docker/size/deineagenturug/gvm/latest-full?icon=docker&label=size)](https://hub.docker.com/r/deineagenturug/gvm/)|Basic Image with PDF support and Data (this will first Initialized on start) - normal usage with `-v <volume>:/opt/database ...`|
+|`deineagenturug/gvm:latest-data`<br />[![Docker Image Size](https://badgen.net/docker/size/deineagenturug/gvm/latest-data?icon=docker&label=size)](https://hub.docker.com/r/deineagenturug/gvm/)|Image without PDF but with Data initialized - normal usage **WITHOUT** `-v <volume>:/opt/database ...`|
+|`deineagenturug/gvm:latest-data-full`<br />[![Docker Image Size](https://badgen.net/docker/size/deineagenturug/gvm/latest-data-full?icon=docker&label=size)](https://hub.docker.com/r/deineagenturug/gvm/)|Image with PDF and Data initialized - normal usage **WITHOUT** `-v <volume>:/opt/database ...`|
+|`deineagenturug/openvas-scanner:latest`<br />[![Docker Image Size](https://badgen.net/docker/size/deineagenturug/openvas-scanner/latest?icon=docker&label=size)](https://hub.docker.com/r/deineagenturug/openvas-scanner/)|Image as Standalone Scanner for usage i.e. in DMZ|
 
 
 IF YOU SEE SOMETHING OUT OF DATE PLEASE CREATE AN [ISSUE](https://github.com/DeineAgenturUG/greenbone-gvm-openvas-for-docker/issues/new) WITH TITLE PREFIX `WIKI:`.
