@@ -5,7 +5,10 @@ Welcome to the greenbone-gvm-openvas-for-docker wiki!
 
 [![Docker Pulls](https://badgen.net/docker/pulls/deineagenturug/gvm?icon=docker&label=pulls)](https://hub.docker.com/r/deineagenturug/gvm/)
 [![Docker Stars](https://badgen.net/docker/stars/deineagenturug/gvm?icon=docker&label=stars)](https://hub.docker.com/r/deineagenturug/gvm/)
-[![Docker Image Size](https://badgen.net/docker/size/deineagenturug/gvm?icon=docker&label=image%20size)](https://hub.docker.com/r/deineagenturug/gvm/)
+[![Docker Image Size](https://badgen.net/docker/size/deineagenturug/gvm/latest?icon=docker&label=image%20size:%20latest)](https://hub.docker.com/r/deineagenturug/gvm/)
+[![Docker Image Size](https://badgen.net/docker/size/deineagenturug/gvm/latest-full?icon=docker&label=image%20size:%20latest-full)](https://hub.docker.com/r/deineagenturug/gvm/)
+[![Docker Image Size](https://badgen.net/docker/size/deineagenturug/gvm/latest-data?icon=docker&label=image%20size:%20latest-data)](https://hub.docker.com/r/deineagenturug/gvm/)
+[![Docker Image Size](https://badgen.net/docker/size/deineagenturug/gvm/latest-data-full?icon=docker&label=image%20size:%20latest-data-full)](https://hub.docker.com/r/deineagenturug/gvm/)
 ![Github stars](https://badgen.net/github/stars/DeineAgenturUG/greenbone-gvm-openvas-for-docker?icon=github&label=stars)
 ![Github forks](https://badgen.net/github/forks/DeineAgenturUG/greenbone-gvm-openvas-for-docker?icon=github&label=forks)
 ![Github issues](https://img.shields.io/github/issues/DeineAgenturUG/greenbone-gvm-openvas-for-docker)
