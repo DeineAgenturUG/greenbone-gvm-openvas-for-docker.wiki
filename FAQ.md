@@ -25,7 +25,7 @@ su -c "gvmd --listen=0.0.0.0 --port=9390"
 
 # gvm in the start.sh with
 
-su -c "gvmd --unix-socket=/usr/var/run/gvmd.sock/gvmd.sock" gvm. 
+su -c "gvmd --unix-socket=/usr/var/run/gvmd.sock" gvm. 
 
 # This will create a socket in the /usr/var/run/ folder
 ```
@@ -130,7 +130,7 @@ Ensuring you take note of the password for the 2nd create user
 
 You can build your own image:
 ```
-FROM securecompliance/gvm:latest
+FROM deineagenturug/gvm:latest
 ENV HTTPS=true \
     CERTIFICATE=/etc/ssl/cert/MY_SSL_CERT.pem \
     CERTIFICATE_KEY=/etc/ssl/private/MY_SSL_CERT.key

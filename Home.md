@@ -3,7 +3,7 @@
 Welcome to the greenbone-gvm-openvas-for-docker wiki!
 
 
-[![Docker Pulls](https://camo.githubusercontent.com/3e63cf99dc710db046e20197cd8a327e5db79805/68747470733a2f2f696d672e736869656c64732e696f2f646f636b65722f70756c6c732f736563757265636f6d706c69616e63652f67766d2e737667)](https://hub.docker.com/r/securecompliance/gvm/) [![Docker Stars](https://camo.githubusercontent.com/4e1e7c9b4e7a6d79c1cb606cd33473a101a0962e/68747470733a2f2f696d672e736869656c64732e696f2f646f636b65722f73746172732f736563757265636f6d706c69616e63652f67766d2e737667)](https://hub.docker.com/r/securecompliance/gvm/)
+[![Docker Pulls](https://camo.githubusercontent.com/3e63cf99dc710db046e20197cd8a327e5db79805/68747470733a2f2f696d672e736869656c64732e696f2f646f636b65722f70756c6c732f736563757265636f6d706c69616e63652f67766d2e737667)](https://hub.docker.com/r/deineagenturug/gvm/) [![Docker Stars](https://camo.githubusercontent.com/4e1e7c9b4e7a6d79c1cb606cd33473a101a0962e/68747470733a2f2f696d672e736869656c64732e696f2f646f636b65722f73746172732f736563757265636f6d706c69616e63652f67766d2e737667)](https://hub.docker.com/r/deineagenturug/gvm/)
 
 This docker image is based on Greenbone Vulnerability Management 21.4.0. This Docker image was developed to help steamline, cleanup, and improve reliability of the components of the Greenbone Vulnerability stack (Which includes OpenVAS).
 
@@ -14,7 +14,7 @@ IF YOU SEE SOMETHING OUT OF DATE PLEASE CREATE A [ISSUE](https://github.com/Secu
 
 # Table of contents
 
-* [Overview](Home.md)
+* [Overview](Home)
 * [Installing Docker](Install_Docker)
 * [GVM Docker Image](GVM_Image)
 * [Docker Compose](Docker_Compose)
