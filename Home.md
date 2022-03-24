@@ -3,7 +3,13 @@
 Welcome to the greenbone-gvm-openvas-for-docker wiki!
 
 
-[![Docker Pulls](https://camo.githubusercontent.com/3e63cf99dc710db046e20197cd8a327e5db79805/68747470733a2f2f696d672e736869656c64732e696f2f646f636b65722f70756c6c732f736563757265636f6d706c69616e63652f67766d2e737667)](https://hub.docker.com/r/deineagenturug/gvm/) [![Docker Stars](https://camo.githubusercontent.com/4e1e7c9b4e7a6d79c1cb606cd33473a101a0962e/68747470733a2f2f696d672e736869656c64732e696f2f646f636b65722f73746172732f736563757265636f6d706c69616e63652f67766d2e737667)](https://hub.docker.com/r/deineagenturug/gvm/)
+[![Docker Pulls](https://badgen.net/docker/pulls/deineagenturug/gvm?icon=docker&label=pulls)](https://hub.docker.com/r/deineagenturug/gvm/)
+[![Docker Stars](https://badgen.net/docker/stars/deineagenturug/gvm?icon=docker&label=stars)](https://hub.docker.com/r/deineagenturug/gvm/)
+[![Docker Image Size](https://badgen.net/docker/size/deineagenturug/gvm?icon=docker&label=image%20size)](https://hub.docker.com/r/deineagenturug/gvm/)
+![Github stars](https://badgen.net/github/stars/DeineAgenturUG/greenbone-gvm-openvas-for-docker?icon=github&label=stars)
+![Github forks](https://badgen.net/github/forks/DeineAgenturUG/greenbone-gvm-openvas-for-docker?icon=github&label=forks)
+![Github issues](https://img.shields.io/github/issues/DeineAgenturUG/greenbone-gvm-openvas-for-docker)
+![Github last-commit](https://img.shields.io/github/last-commit/DeineAgenturUG/greenbone-gvm-openvas-for-docker)
 
 This docker image is based on Greenbone Vulnerability Management 21.4.0. This Docker image was developed to help steamline, cleanup, and improve reliability of the components of the Greenbone Vulnerability stack (Which includes OpenVAS).
 
