@@ -28,12 +28,12 @@ IF YOU SEE SOMETHING OUT OF DATE PLEASE CREATE AN [ISSUE](https://github.com/Dei
 # Table of contents
 
 * [Overview](Home)
-* [Installing Docker](Install_Docker)
-* [GVM Docker Image](GVM_Image)
-* [Docker Compose](Docker_Compose)
-* [OpenVAS Scanner Image](OpenVAS_Image)
+* [Installing Docker](Install-Docker)
+* [GVM Docker Image](GVM-Image)
+* [Docker Compose](Docker-Compose)
+* [OpenVAS Scanner Image](OpenVAS-Image)
 * [Environment Variables](Variables)
 * [Build](Build)
 * [FAQ](FAQ)
-* [APK Build](APK_Build)
+* [APK Build](APK-Build)
 
