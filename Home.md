@@ -5,10 +5,6 @@ Welcome to the greenbone-gvm-openvas-for-docker wiki!
 
 [![Docker Pulls](https://badgen.net/docker/pulls/deineagenturug/gvm?icon=docker&label=pulls)](https://hub.docker.com/r/deineagenturug/gvm/)
 [![Docker Stars](https://badgen.net/docker/stars/deineagenturug/gvm?icon=docker&label=stars)](https://hub.docker.com/r/deineagenturug/gvm/)
-[![Docker Image Size](https://badgen.net/docker/size/deineagenturug/gvm/latest?icon=docker&label=image%20size:%20latest)](https://hub.docker.com/r/deineagenturug/gvm/)
-[![Docker Image Size](https://badgen.net/docker/size/deineagenturug/gvm/latest-full?icon=docker&label=image%20size:%20latest-full)](https://hub.docker.com/r/deineagenturug/gvm/)
-[![Docker Image Size](https://badgen.net/docker/size/deineagenturug/gvm/latest-data?icon=docker&label=image%20size:%20latest-data)](https://hub.docker.com/r/deineagenturug/gvm/)
-[![Docker Image Size](https://badgen.net/docker/size/deineagenturug/gvm/latest-data-full?icon=docker&label=image%20size:%20latest-data-full)](https://hub.docker.com/r/deineagenturug/gvm/)
 ![Github stars](https://badgen.net/github/stars/DeineAgenturUG/greenbone-gvm-openvas-for-docker?icon=github&label=stars)
 ![Github forks](https://badgen.net/github/forks/DeineAgenturUG/greenbone-gvm-openvas-for-docker?icon=github&label=forks)
 ![Github issues](https://img.shields.io/github/issues/DeineAgenturUG/greenbone-gvm-openvas-for-docker)
@@ -17,6 +13,13 @@ Welcome to the greenbone-gvm-openvas-for-docker wiki!
 This docker image is based on Greenbone Vulnerability Management 21.4.0. This Docker image was developed to help steamline, cleanup, and improve reliability of the components of the Greenbone Vulnerability stack (Which includes OpenVAS).
 
 This guide will explain how to deploy our greenbone/openvas container with the postgresql database accessible for third party database tools. This also assumes that you will use the remote openvas scanner for a distributed deploymenti (not required). This allows you control multiple lightweight openvas scanners over SSH with a single webUI. We have modified the way the remote scanner communicates to improve the security and ease of setup.
+
+|Image|Size|Architecture|Description|
+|-----|----|------------|-----------|
+|`docker pull deineagenturug/gvm:latest`|[![Docker Image Size](https://badgen.net/docker/size/deineagenturug/gvm/latest?icon=docker&label=image%20size)](https://hub.docker.com/r/deineagenturug/gvm/)|`amd64, arm64, arm/v7`|This image is basic Image without PDF and Data (this will first Initialized on start) - normal usage with `-v <volume>:/opt/database ...`|
+|`docker pull deineagenturug/gvm:latest-full`|[![Docker Image Size](https://badgen.net/docker/size/deineagenturug/gvm/latest-full?icon=docker&label=image%20size)](https://hub.docker.com/r/deineagenturug/gvm/)|`amd64, arm64, arm/v7`|This image is basic Image with PDF support and Data (this will first Initialized on start) - normal usage with `-v <volume>:/opt/database ...`|
+|`docker pull deineagenturug/gvm:latest-data`|[![Docker Image Size](https://badgen.net/docker/size/deineagenturug/gvm/latest-data?icon=docker&label=image%20size)](https://hub.docker.com/r/deineagenturug/gvm/)|`amd64, arm64, arm/v7`|This image is Image without PDF but with Data initialized - normal usage **WITHOUT** `-v <volume>:/opt/database ...`|
+|`docker pull deineagenturug/gvm:latest-data-full`|[![Docker Image Size](https://badgen.net/docker/size/deineagenturug/gvm/latest-data-full?icon=docker&label=image%20size)](https://hub.docker.com/r/deineagenturug/gvm/)|`amd64, arm64, arm/v7`|This image is Image with PDF and Data initialized - normal usage **WITHOUT** `-v <volume>:/opt/database ...`|
 
 
 IF YOU SEE SOMETHING OUT OF DATE PLEASE CREATE A [ISSUE](https://github.com/Secure-Compliance-Solutions-LLC/gitbook/issues/new) OR FORK AND MAKE A PULL REQUEST.
