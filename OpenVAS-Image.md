@@ -50,11 +50,11 @@ With Image TAG after `21.4.0-v5`
    docker exec -it gvm /add-scanner.sh
    ```
    This will prompt you for your scanner name, \"Scanner id\", and Public Key
-
+   ```
    Scanner Name: **This can be anything you want**
    Scanner ID: **generated id from remote openvas scanner**
-   Scanner public key: **private key from scanner**
-
+   Scanner public key: **public key from scanner**
+   ```
    You will receive a confirmation that the scanner has been added
 
 5. Login to the GVM server web interface and navtigate to **Configuration -> Scanners** to see the scanner you just added.
