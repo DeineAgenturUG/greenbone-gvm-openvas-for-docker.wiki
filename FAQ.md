@@ -149,3 +149,8 @@ You can use Volumes:
 
 
 
+### Question 9 - I'm behind a PROXY how can I connect to the Internet?
+
+#### You can use the `-E` or `--env` arguments.
+
+`--env HTTP_PROXY="http://proxy.internal.local:3128" --env HTTPS_PROXY="http://proxy.internal.local:3128" --env RSYNC_PROXY="proxy.internal.local:3128"`
