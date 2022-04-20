@@ -154,3 +154,11 @@ You can use Volumes:
 #### You can use the `-E` or `--env` arguments.
 
 `--env HTTP_PROXY="http://proxy.internal.local:3128" --env HTTPS_PROXY="http://proxy.internal.local:3128" --env RSYNC_PROXY="proxy.internal.local:3128"`
+
+
+
+### Question 10 - I'm using the outdated `securecompliance/gvm` how can I upgrade to use `deineagenturug/gvm`?
+
+#### Check our current (development release) to upgrade your old PostgreSQL Database from the `securecompliance/gvm` images.
+
+Please check out the [comment](https://github.com/DeineAgenturUG/greenbone-gvm-openvas-for-docker/issues/16#issuecomment-1104247172) of the [Issue #16](https://github.com/DeineAgenturUG/greenbone-gvm-openvas-for-docker/issues/16). 
