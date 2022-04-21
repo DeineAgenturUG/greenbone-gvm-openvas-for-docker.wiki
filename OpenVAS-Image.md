@@ -17,13 +17,7 @@ Steps to deploy remote scanner:
 
 2. Deploy the scanner container on the remote host
 
-   With Image TAG after `21.4.0-v5`
-   
-   ```shell
-   docker run --detach --volume ./storage/openvas-plugins:/var/lib/openvas/plugins --env MASTER_ADDRESS={IP or Hostname of GVM container} --env MASTER_PORT=2222 --name scanner securecompliance/openvas
-   ```
-
-   **Persistent Folder with ssh data with Image TAG after `21.4.0-v5`**
+   **Persistent Folder with ssh data**
    ```
    docker run \
       --detach  --volume ./storage/openvas-plugins:/var/lib/openvas/plugins \
@@ -54,7 +48,7 @@ Steps to deploy remote scanner:
 4. On the host with the GVM server container, run the following command:
 
    ```
-   docker exec -it gvm /add-scanner.sh
+   docker exec -it gvm /opt/setup/scripts/add-scanner.sh
    ```
    This will prompt you for your scanner name, \"Scanner id\", and Public Key
    ```
@@ -64,6 +58,9 @@ Steps to deploy remote scanner:
    ```
    You will receive a confirmation that the scanner has been added
 
-5. Login to the GVM server web interface and navtigate to **Configuration -> Scanners** to see the scanner you just added.
+5. Once you registered your new additional Scanner to the Master, you need to **restart** the new OpenVAS Scanner Container. 
+   I really mean, **restart** (`docker restart...`) - not recreate or delete and create a new one... 
 
-6. You can click the sheild icon next to the scanner to verify the scanner connectivity.
+7. Login to the GVM server web interface and navigate to **Configuration -> Scanners** to see the scanner you just added.
+
+8. You can click the shield icon next to the scanner to verify the scanner connectivity.
