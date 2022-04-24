@@ -24,4 +24,6 @@
    sudo setcap cap_net_raw,cap_net_admin=eip /usr/local/bin/ospd-openvas
    ```
 
+This information are for both the `gvm` and `openvas-scanner` image - and already included.
+
 ℹ️ All here collected information are without warranty of correctness. They at least working for me. If you have more details, hints, found things are wrong or have more know legend please feel free to share it with us and open an issue with a Title that is starting with `WIKI:`
