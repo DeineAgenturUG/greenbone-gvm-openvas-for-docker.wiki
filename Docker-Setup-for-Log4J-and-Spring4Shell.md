@@ -9,6 +9,7 @@
   * ⚠️ you will not able to connect between the HOST and CONTAINER - a limitation for the `ipvlan` and `macvlan`
   * think about docker plugins that allows you to use a DHCP Server to get the IP
 * Container should use `--privileged` or `--add-caps NET_ADMIN` and `--add-caps NET_RAW` (not full sure if this is all which will need)
+* Container Security-Opt `--security-opt seccomp=unconfined --security-opt apparmor=unconfined`
 * There should some commands with additional rights:
    ```shell
    # used from https://community.greenbone.net/t/ospd-openvas-dont-have-permission-to-capture-on-that-device/4564/39
