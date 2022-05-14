@@ -29,6 +29,7 @@ IF YOU SEE SOMETHING OUT OF DATE PLEASE CREATE AN [ISSUE](https://github.com/Dei
 
 * [Overview](Home)
 * [GVM Docker Image](GVM-Image)
+* [Upgrade Postgresql to version 13](Database-upgrade-from-version-below-Postgresql-13)
 * [Docker Compose](Docker-Compose)
 * [OpenVAS Scanner Image](OpenVAS-Image)
 * [Environment Variables](Variables)
